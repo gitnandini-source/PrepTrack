@@ -1,4 +1,6 @@
 # PrepTrack - MERN Stack Application
+![Dashboard](Screenshot%202026-12-19%20163428.png)
+![Tasks](Screenshot%202026-12-19%20163409.png)
 
 PrepTrack is a web application to help students track their exam preparation,
 manage subjects, tasks, and monitor their progress in one place.
@@ -17,7 +19,7 @@ manage subjects, tasks, and monitor their progress in one place.
 - **Tools:** Git, GitHub, VS Code, Code0 (AI IDE)
 
 ## 🏛️ Application Architecture
-## 🏛️ Application Architecture
+
 
 ### How the App Works:
 User (Browser) -> React Frontend -> Express Backend -> MongoDB Database
